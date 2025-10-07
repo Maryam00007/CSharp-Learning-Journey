@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0AFCF3E5-2B96-4AA4-BD5A-29C8D8AE1649}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>_10_assignments</RootNamespace>
+    <AssemblyName>10 assignments</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AutoMobile Calculating Cost .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutoMobile Calculating Cost .Designer.cs">
+      <DependentUpon>AutoMobile Calculating Cost .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Body Mass Index Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Body Mass Index Form.Designer.cs">
+      <DependentUpon>Body Mass Index Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Calculating Insurrance 6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Calculating Insurrance 6.Designer.cs">
+      <DependentUpon>Calculating Insurrance 6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Converting angel to radiant and degree Assign 5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Converting angel to radiant and degree Assign 5.Designer.cs">
+      <DependentUpon>Converting angel to radiant and degree Assign 5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fuel Economy form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fuel Economy form.Designer.cs">
+      <DependentUpon>Fuel Economy form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home.Designer.cs">
+      <DependentUpon>Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ingredient adjuster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ingredient adjuster.Designer.cs">
+      <DependentUpon>Ingredient adjuster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Protein Calculator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Protein Calculator.Designer.cs">
+      <DependentUpon>Protein Calculator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sale Price Calculator form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sale Price Calculator form.Designer.cs">
+      <DependentUpon>Sale Price Calculator form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stadium Seating.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Stadium Seating.Designer.cs">
+      <DependentUpon>Stadium Seating.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tip &amp; Tax Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tip &amp; Tax Form.Designer.cs">
+      <DependentUpon>Tip &amp; Tax Form.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AutoMobile Calculating Cost .resx">
+      <DependentUpon>AutoMobile Calculating Cost .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Body Mass Index Form.resx">
+      <DependentUpon>Body Mass Index Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Calculating Insurrance 6.resx">
+      <DependentUpon>Calculating Insurrance 6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Converting angel to radiant and degree Assign 5.resx">
+      <DependentUpon>Converting angel to radiant and degree Assign 5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fuel Economy form.resx">
+      <DependentUpon>Fuel Economy form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home.resx">
+      <DependentUpon>Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ingredient adjuster.resx">
+      <DependentUpon>Ingredient adjuster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Protein Calculator.resx">
+      <DependentUpon>Protein Calculator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sale Price Calculator form.resx">
+      <DependentUpon>Sale Price Calculator form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Stadium Seating.resx">
+      <DependentUpon>Stadium Seating.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tip &amp; Tax Form.resx">
+      <DependentUpon>Tip &amp; Tax Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
